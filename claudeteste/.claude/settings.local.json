@@ -1,7 +1,10 @@
 {
   "permissions": {
     "allow": [
-      "Bash(python3 -c \"import json; d=json.load\\(open\\('C:/PROJETOS/claudeteste/.claude/settings.json'\\)\\); print\\(d['hooks']['Stop'][0]['hooks'][0]['command']\\)\")"
+      "Bash(python3 -c \"import json; d=json.load\\(open\\('C:/PROJETOS/claudeteste/.claude/settings.json'\\)\\); print\\(d['hooks']['Stop'][0]['hooks'][0]['command']\\)\")",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git push *)"
     ]
   }
 }
